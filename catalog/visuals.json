@@ -37846,5 +37846,356 @@
       "attribution": "Character stylesheet by Ryan Baker-Barrett of Applied Behavioral Health Practice · CC BY-SA 4.0 · https://getadhd.care · https://appliedbehavioral.health."
     },
     "image_sha256": "3315b9522292220611b23ceb5c11cdf396614c8b04fee3d5a621c8103eded517"
+  },
+  {
+    "id": "0-5-communication-ignore-the-other-person-pastel-symbol-v1",
+    "title": "Ignore the other person",
+    "age_strand": "0-5",
+    "min_age": 0,
+    "max_age": 5,
+    "category": "communication",
+    "keywords": [
+      "ignore the other person",
+      "ignore",
+      "do not engage",
+      "focus elsewhere",
+      "peer interaction",
+      "social skills",
+      "pastel symbol",
+      "communication"
+    ],
+    "status": "draft",
+    "style": "Pastel symbolic character with navy outlines",
+    "assets": [
+      "visuals/0-5/communication/peer-responses/ignore-the-other-person.svg"
+    ],
+    "alt_text": "A young child is calmly looking down at an open book, attention focused on the book, a peer nearby speaking with one small speech bubble; the focal child is not engaging.",
+    "generation_prompt": "Match the supplied asking-a-question illustration. Show an age-appropriate character calmly looking down at an open book, attention focused on the book, a peer nearby speaking with one small speech bubble; the focal child is not engaging. Use navy outlines, a white symbolic figure, pastel clothing and a transparent background.",
+    "source": "Generated with built-in OpenAI image_gen using the user-supplied asking-a-question image, then traced into editable SVG paths.",
+    "usage_rights": "Ryan Baker-Barrett of Applied Behavioral Health Practice — https://getadhd.care · https://appliedbehavioral.health — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).",
+    "created_at": "2026-12-07",
+    "review_notes": "Draft. Communicate once or twice is represented by two speech bubbles containing one dot and two dots. SVG contains editable vector paths."
+  },
+  {
+    "id": "0-5-communication-walk-away-from-the-other-person-pastel-symbol-v1",
+    "title": "Walk away from the other person",
+    "age_strand": "0-5",
+    "min_age": 0,
+    "max_age": 5,
+    "category": "communication",
+    "keywords": [
+      "walk away from the other person",
+      "walk away",
+      "leave",
+      "give space",
+      "peer interaction",
+      "social skills",
+      "pastel symbol",
+      "communication"
+    ],
+    "status": "draft",
+    "style": "Pastel symbolic character with navy outlines",
+    "assets": [
+      "visuals/0-5/communication/peer-responses/walk-away-from-the-other-person.svg"
+    ],
+    "alt_text": "A young child is walking calmly away from a stationary peer, feet and body clearly oriented away and a visible gap between them, one simple directional arrow.",
+    "generation_prompt": "Match the supplied asking-a-question illustration. Show an age-appropriate character walking calmly away from a stationary peer, feet and body clearly oriented away and a visible gap between them, one simple directional arrow. Use navy outlines, a white symbolic figure, pastel clothing and a transparent background.",
+    "source": "Generated with built-in OpenAI image_gen using the user-supplied asking-a-question image, then traced into editable SVG paths.",
+    "usage_rights": "Ryan Baker-Barrett of Applied Behavioral Health Practice — https://getadhd.care · https://appliedbehavioral.health — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).",
+    "created_at": "2026-12-07",
+    "review_notes": "Draft. Communicate once or twice is represented by two speech bubbles containing one dot and two dots. SVG contains editable vector paths."
+  },
+  {
+    "id": "0-5-communication-get-help-pastel-symbol-v1",
+    "title": "Get help",
+    "age_strand": "0-5",
+    "min_age": 0,
+    "max_age": 5,
+    "category": "communication",
+    "keywords": [
+      "get help",
+      "ask for help",
+      "trusted adult",
+      "teacher",
+      "peer interaction",
+      "social skills",
+      "pastel symbol",
+      "communication"
+    ],
+    "status": "draft",
+    "style": "Pastel symbolic character with navy outlines",
+    "assets": [
+      "visuals/0-5/communication/peer-responses/get-help.svg"
+    ],
+    "alt_text": "A young child is approaching a friendly adult teacher and gesturing toward them for assistance, adult leaning down and listening warmly.",
+    "generation_prompt": "Match the supplied asking-a-question illustration. Show an age-appropriate character approaching a friendly adult teacher and gesturing toward them for assistance, adult leaning down and listening warmly. Use navy outlines, a white symbolic figure, pastel clothing and a transparent background.",
+    "source": "Generated with built-in OpenAI image_gen using the user-supplied asking-a-question image, then traced into editable SVG paths.",
+    "usage_rights": "Ryan Baker-Barrett of Applied Behavioral Health Practice — https://getadhd.care · https://appliedbehavioral.health — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).",
+    "created_at": "2026-12-07",
+    "review_notes": "Draft. Communicate once or twice is represented by two speech bubbles containing one dot and two dots. SVG contains editable vector paths."
+  },
+  {
+    "id": "0-5-communication-communicate-once-or-twice-pastel-symbol-v1",
+    "title": "Communicate once or twice",
+    "age_strand": "0-5",
+    "min_age": 0,
+    "max_age": 5,
+    "category": "communication",
+    "keywords": [
+      "communicate once or twice",
+      "communicate",
+      "speak",
+      "brief statement",
+      "boundaries",
+      "peer interaction",
+      "social skills",
+      "pastel symbol",
+      "communication"
+    ],
+    "status": "draft",
+    "style": "Pastel symbolic character with navy outlines",
+    "assets": [
+      "visuals/0-5/communication/peer-responses/communicate-once-or-twice.svg"
+    ],
+    "alt_text": "A young child is facing a peer calmly, one hand open in a composed speaking gesture, two small speech bubbles near the focal child with one and two simple dots respectively to signify one or two brief statements.",
+    "generation_prompt": "Match the supplied asking-a-question illustration. Show an age-appropriate character facing a peer calmly, one hand open in a composed speaking gesture, two small speech bubbles near the focal child with one and two simple dots respectively to signify one or two brief statements. Use navy outlines, a white symbolic figure, pastel clothing and a transparent background.",
+    "source": "Generated with built-in OpenAI image_gen using the user-supplied asking-a-question image, then traced into editable SVG paths.",
+    "usage_rights": "Ryan Baker-Barrett of Applied Behavioral Health Practice — https://getadhd.care · https://appliedbehavioral.health — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).",
+    "created_at": "2026-12-07",
+    "review_notes": "Draft. Communicate once or twice is represented by two speech bubbles containing one dot and two dots. SVG contains editable vector paths."
+  },
+  {
+    "id": "6-11-communication-ignore-the-other-person-pastel-symbol-v1",
+    "title": "Ignore the other person",
+    "age_strand": "6-11",
+    "min_age": 6,
+    "max_age": 11,
+    "category": "communication",
+    "keywords": [
+      "ignore the other person",
+      "ignore",
+      "do not engage",
+      "focus elsewhere",
+      "peer interaction",
+      "social skills",
+      "pastel symbol",
+      "communication"
+    ],
+    "status": "draft",
+    "style": "Pastel symbolic character with navy outlines",
+    "assets": [
+      "visuals/6-11/communication/peer-responses/ignore-the-other-person.svg"
+    ],
+    "alt_text": "A school-age child is calmly looking down at an open book, attention focused on the book, a peer nearby speaking with one small speech bubble; the focal child is not engaging.",
+    "generation_prompt": "Match the supplied asking-a-question illustration. Show an age-appropriate character calmly looking down at an open book, attention focused on the book, a peer nearby speaking with one small speech bubble; the focal child is not engaging. Use navy outlines, a white symbolic figure, pastel clothing and a transparent background.",
+    "source": "Generated with built-in OpenAI image_gen using the user-supplied asking-a-question image, then traced into editable SVG paths.",
+    "usage_rights": "Ryan Baker-Barrett of Applied Behavioral Health Practice — https://getadhd.care · https://appliedbehavioral.health — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).",
+    "created_at": "2026-12-07",
+    "review_notes": "Draft. Communicate once or twice is represented by two speech bubbles containing one dot and two dots. SVG contains editable vector paths."
+  },
+  {
+    "id": "6-11-communication-walk-away-from-the-other-person-pastel-symbol-v1",
+    "title": "Walk away from the other person",
+    "age_strand": "6-11",
+    "min_age": 6,
+    "max_age": 11,
+    "category": "communication",
+    "keywords": [
+      "walk away from the other person",
+      "walk away",
+      "leave",
+      "give space",
+      "peer interaction",
+      "social skills",
+      "pastel symbol",
+      "communication"
+    ],
+    "status": "draft",
+    "style": "Pastel symbolic character with navy outlines",
+    "assets": [
+      "visuals/6-11/communication/peer-responses/walk-away-from-the-other-person.svg"
+    ],
+    "alt_text": "A school-age child is walking calmly away from a stationary peer, feet and body clearly oriented away and a visible gap between them, one simple directional arrow.",
+    "generation_prompt": "Match the supplied asking-a-question illustration. Show an age-appropriate character walking calmly away from a stationary peer, feet and body clearly oriented away and a visible gap between them, one simple directional arrow. Use navy outlines, a white symbolic figure, pastel clothing and a transparent background.",
+    "source": "Generated with built-in OpenAI image_gen using the user-supplied asking-a-question image, then traced into editable SVG paths.",
+    "usage_rights": "Ryan Baker-Barrett of Applied Behavioral Health Practice — https://getadhd.care · https://appliedbehavioral.health — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).",
+    "created_at": "2026-12-07",
+    "review_notes": "Draft. Communicate once or twice is represented by two speech bubbles containing one dot and two dots. SVG contains editable vector paths."
+  },
+  {
+    "id": "6-11-communication-get-help-pastel-symbol-v1",
+    "title": "Get help",
+    "age_strand": "6-11",
+    "min_age": 6,
+    "max_age": 11,
+    "category": "communication",
+    "keywords": [
+      "get help",
+      "ask for help",
+      "trusted adult",
+      "teacher",
+      "peer interaction",
+      "social skills",
+      "pastel symbol",
+      "communication"
+    ],
+    "status": "draft",
+    "style": "Pastel symbolic character with navy outlines",
+    "assets": [
+      "visuals/6-11/communication/peer-responses/get-help.svg"
+    ],
+    "alt_text": "A school-age child is approaching a friendly adult teacher and gesturing toward them for assistance, adult leaning down and listening warmly.",
+    "generation_prompt": "Match the supplied asking-a-question illustration. Show an age-appropriate character approaching a friendly adult teacher and gesturing toward them for assistance, adult leaning down and listening warmly. Use navy outlines, a white symbolic figure, pastel clothing and a transparent background.",
+    "source": "Generated with built-in OpenAI image_gen using the user-supplied asking-a-question image, then traced into editable SVG paths.",
+    "usage_rights": "Ryan Baker-Barrett of Applied Behavioral Health Practice — https://getadhd.care · https://appliedbehavioral.health — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).",
+    "created_at": "2026-12-07",
+    "review_notes": "Draft. Communicate once or twice is represented by two speech bubbles containing one dot and two dots. SVG contains editable vector paths."
+  },
+  {
+    "id": "6-11-communication-communicate-once-or-twice-pastel-symbol-v1",
+    "title": "Communicate once or twice",
+    "age_strand": "6-11",
+    "min_age": 6,
+    "max_age": 11,
+    "category": "communication",
+    "keywords": [
+      "communicate once or twice",
+      "communicate",
+      "speak",
+      "brief statement",
+      "boundaries",
+      "peer interaction",
+      "social skills",
+      "pastel symbol",
+      "communication"
+    ],
+    "status": "draft",
+    "style": "Pastel symbolic character with navy outlines",
+    "assets": [
+      "visuals/6-11/communication/peer-responses/communicate-once-or-twice.svg"
+    ],
+    "alt_text": "A school-age child is facing a peer calmly, one hand open in a composed speaking gesture, two small speech bubbles near the focal child with one and two simple dots respectively to signify one or two brief statements.",
+    "generation_prompt": "Match the supplied asking-a-question illustration. Show an age-appropriate character facing a peer calmly, one hand open in a composed speaking gesture, two small speech bubbles near the focal child with one and two simple dots respectively to signify one or two brief statements. Use navy outlines, a white symbolic figure, pastel clothing and a transparent background.",
+    "source": "Generated with built-in OpenAI image_gen using the user-supplied asking-a-question image, then traced into editable SVG paths.",
+    "usage_rights": "Ryan Baker-Barrett of Applied Behavioral Health Practice — https://getadhd.care · https://appliedbehavioral.health — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).",
+    "created_at": "2026-12-07",
+    "review_notes": "Draft. Communicate once or twice is represented by two speech bubbles containing one dot and two dots. SVG contains editable vector paths."
+  },
+  {
+    "id": "12-18-communication-ignore-the-other-person-pastel-symbol-v1",
+    "title": "Ignore the other person",
+    "age_strand": "12-18",
+    "min_age": 12,
+    "max_age": 18,
+    "category": "communication",
+    "keywords": [
+      "ignore the other person",
+      "ignore",
+      "do not engage",
+      "focus elsewhere",
+      "peer interaction",
+      "social skills",
+      "pastel symbol",
+      "communication"
+    ],
+    "status": "draft",
+    "style": "Pastel symbolic character with navy outlines",
+    "assets": [
+      "visuals/12-18/communication/peer-responses/ignore-the-other-person.svg"
+    ],
+    "alt_text": "A teen is calmly looking down at an open book, attention focused on the book, a peer nearby speaking with one small speech bubble; the focal child is not engaging.",
+    "generation_prompt": "Match the supplied asking-a-question illustration. Show an age-appropriate character calmly looking down at an open book, attention focused on the book, a peer nearby speaking with one small speech bubble; the focal child is not engaging. Use navy outlines, a white symbolic figure, pastel clothing and a transparent background.",
+    "source": "Generated with built-in OpenAI image_gen using the user-supplied asking-a-question image, then traced into editable SVG paths.",
+    "usage_rights": "Ryan Baker-Barrett of Applied Behavioral Health Practice — https://getadhd.care · https://appliedbehavioral.health — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).",
+    "created_at": "2026-12-07",
+    "review_notes": "Draft. Communicate once or twice is represented by two speech bubbles containing one dot and two dots. SVG contains editable vector paths."
+  },
+  {
+    "id": "12-18-communication-walk-away-from-the-other-person-pastel-symbol-v1",
+    "title": "Walk away from the other person",
+    "age_strand": "12-18",
+    "min_age": 12,
+    "max_age": 18,
+    "category": "communication",
+    "keywords": [
+      "walk away from the other person",
+      "walk away",
+      "leave",
+      "give space",
+      "peer interaction",
+      "social skills",
+      "pastel symbol",
+      "communication"
+    ],
+    "status": "draft",
+    "style": "Pastel symbolic character with navy outlines",
+    "assets": [
+      "visuals/12-18/communication/peer-responses/walk-away-from-the-other-person.svg"
+    ],
+    "alt_text": "A teen is walking calmly away from a stationary peer, feet and body clearly oriented away and a visible gap between them, one simple directional arrow.",
+    "generation_prompt": "Match the supplied asking-a-question illustration. Show an age-appropriate character walking calmly away from a stationary peer, feet and body clearly oriented away and a visible gap between them, one simple directional arrow. Use navy outlines, a white symbolic figure, pastel clothing and a transparent background.",
+    "source": "Generated with built-in OpenAI image_gen using the user-supplied asking-a-question image, then traced into editable SVG paths.",
+    "usage_rights": "Ryan Baker-Barrett of Applied Behavioral Health Practice — https://getadhd.care · https://appliedbehavioral.health — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).",
+    "created_at": "2026-12-07",
+    "review_notes": "Draft. Communicate once or twice is represented by two speech bubbles containing one dot and two dots. SVG contains editable vector paths."
+  },
+  {
+    "id": "12-18-communication-get-help-pastel-symbol-v1",
+    "title": "Get help",
+    "age_strand": "12-18",
+    "min_age": 12,
+    "max_age": 18,
+    "category": "communication",
+    "keywords": [
+      "get help",
+      "ask for help",
+      "trusted adult",
+      "teacher",
+      "peer interaction",
+      "social skills",
+      "pastel symbol",
+      "communication"
+    ],
+    "status": "draft",
+    "style": "Pastel symbolic character with navy outlines",
+    "assets": [
+      "visuals/12-18/communication/peer-responses/get-help.svg"
+    ],
+    "alt_text": "A teen is approaching a friendly adult teacher and gesturing toward them for assistance, adult leaning down and listening warmly.",
+    "generation_prompt": "Match the supplied asking-a-question illustration. Show an age-appropriate character approaching a friendly adult teacher and gesturing toward them for assistance, adult leaning down and listening warmly. Use navy outlines, a white symbolic figure, pastel clothing and a transparent background.",
+    "source": "Generated with built-in OpenAI image_gen using the user-supplied asking-a-question image, then traced into editable SVG paths.",
+    "usage_rights": "Ryan Baker-Barrett of Applied Behavioral Health Practice — https://getadhd.care · https://appliedbehavioral.health — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).",
+    "created_at": "2026-12-07",
+    "review_notes": "Draft. Communicate once or twice is represented by two speech bubbles containing one dot and two dots. SVG contains editable vector paths."
+  },
+  {
+    "id": "12-18-communication-communicate-once-or-twice-pastel-symbol-v1",
+    "title": "Communicate once or twice",
+    "age_strand": "12-18",
+    "min_age": 12,
+    "max_age": 18,
+    "category": "communication",
+    "keywords": [
+      "communicate once or twice",
+      "communicate",
+      "speak",
+      "brief statement",
+      "boundaries",
+      "peer interaction",
+      "social skills",
+      "pastel symbol",
+      "communication"
+    ],
+    "status": "draft",
+    "style": "Pastel symbolic character with navy outlines",
+    "assets": [
+      "visuals/12-18/communication/peer-responses/communicate-once-or-twice.svg"
+    ],
+    "alt_text": "A teen is facing a peer calmly, one hand open in a composed speaking gesture, two small speech bubbles near the focal child with one and two simple dots respectively to signify one or two brief statements.",
+    "generation_prompt": "Match the supplied asking-a-question illustration. Show an age-appropriate character facing a peer calmly, one hand open in a composed speaking gesture, two small speech bubbles near the focal child with one and two simple dots respectively to signify one or two brief statements. Use navy outlines, a white symbolic figure, pastel clothing and a transparent background.",
+    "source": "Generated with built-in OpenAI image_gen using the user-supplied asking-a-question image, then traced into editable SVG paths.",
+    "usage_rights": "Ryan Baker-Barrett of Applied Behavioral Health Practice — https://getadhd.care · https://appliedbehavioral.health — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).",
+    "created_at": "2026-12-07",
+    "review_notes": "Draft. Communicate once or twice is represented by two speech bubbles containing one dot and two dots. SVG contains editable vector paths."
   }
 ]
