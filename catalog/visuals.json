@@ -38197,5 +38197,368 @@
     "usage_rights": "Ryan Baker-Barrett of Applied Behavioral Health Practice — https://getadhd.care · https://appliedbehavioral.health — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).",
     "created_at": "2026-12-07",
     "review_notes": "Draft. Communicate once or twice is represented by two speech bubbles containing one dot and two dots. SVG contains editable vector paths."
+  },
+  {
+    "id": "0-5-communication-ignore-the-other-person-v1",
+    "title": "Ignore the other person — age 5",
+    "age_strand": "0-5",
+    "min_age": 0,
+    "max_age": 5,
+    "category": "communication",
+    "keywords": [
+      "ignore the other person",
+      "ignore",
+      "give space",
+      "focus elsewhere"
+    ],
+    "status": "draft",
+    "style": "AAC-style flat cartoon with bold contours",
+    "assets": [
+      "visuals/0-5/communication/ignore-the-other-person-v1.png"
+    ],
+    "alt_text": "The main child calmly turns their head and shoulders toward a book held in their hands while a peer beside them talks. Main child's eyes clearly look at book, peer has one empty speech bubble.",
+    "generation_prompt": "Create one square AAC pictogram. The main child calmly turns their head and shoulders toward a book held in their hands while a peer beside them talks. Main child's eyes clearly look at book, peer has one empty speech bubble. Main character age 5, large head short limbs. Match supplied reference's bald white character, rounded face, large expressive eyes, bold dark contours, hoodie and backpack design. Adapt to flat solid opaque #1769AA blue clothing and #F28C28 accents, #202020 outlines, opaque white skin and neutral gray secondary clothing. Clearly distinguish main character in blue from secondary person in gray. Entire figures visible with safe margins. Transparent background. No gradients, glow, haze, shadows, textures, lettering or text. Search metadata only: ignore the other person.",
+    "source": "Generated with OpenAI ImageGen using the user-linked asking-a-question pictogram at commit c8f2a00416793a8007aa0fcc53a3a3d1da9c633a as the style reference.",
+    "usage_rights": "Visual supports by Ryan Baker-Barrett of Applied Behavioral Health Practice. https://getadhd.care · https://appliedbehavioral.health · https://github.com/appliedbhp/visual-supports. Licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Third-party reference credit retained: Adventurer by Lisa Wischofsky, via DiceBear, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Character proportions, hair, colors and action adapted using AI.",
+    "gender_variant": "neutral",
+    "depicted_age": 5,
+    "visual_mode": "character",
+    "face_variant": "expressive",
+    "image_sha256": "7f5ce108b9624459e32ba7de6a6d3acdab6949406ee25cc5eb4decae8d31c782",
+    "created_at": "2026-12-07",
+    "review_notes": "Draft. Square RGBA with transparent background verified. One age-adapted character version per scene."
+  },
+  {
+    "id": "0-5-communication-walk-away-from-the-other-person-v1",
+    "title": "Walk away from the other person — age 5",
+    "age_strand": "0-5",
+    "min_age": 0,
+    "max_age": 5,
+    "category": "communication",
+    "keywords": [
+      "walk away from the other person",
+      "walk away",
+      "leave",
+      "personal space"
+    ],
+    "status": "draft",
+    "style": "AAC-style flat cartoon with bold contours",
+    "assets": [
+      "visuals/0-5/communication/walk-away-from-the-other-person-v1.png"
+    ],
+    "alt_text": "The main child walks away with a clear stepping pose and body facing away from a stationary peer. Leave visible space between them.",
+    "generation_prompt": "Create one square AAC pictogram. The main child walks away with a clear stepping pose and body facing away from a stationary peer. Leave visible space between them. Main character age 5, large head short limbs. Match supplied reference's bald white character, rounded face, large expressive eyes, bold dark contours, hoodie and backpack design. Adapt to flat solid opaque #1769AA blue clothing and #F28C28 accents, #202020 outlines, opaque white skin and neutral gray secondary clothing. Clearly distinguish main character in blue from secondary person in gray. Entire figures visible with safe margins. Transparent background. No gradients, glow, haze, shadows, textures, lettering or text. Search metadata only: walk away from the other person.",
+    "source": "Generated with OpenAI ImageGen using the user-linked asking-a-question pictogram at commit c8f2a00416793a8007aa0fcc53a3a3d1da9c633a as the style reference.",
+    "usage_rights": "Visual supports by Ryan Baker-Barrett of Applied Behavioral Health Practice. https://getadhd.care · https://appliedbehavioral.health · https://github.com/appliedbhp/visual-supports. Licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Third-party reference credit retained: Adventurer by Lisa Wischofsky, via DiceBear, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Character proportions, hair, colors and action adapted using AI.",
+    "gender_variant": "neutral",
+    "depicted_age": 5,
+    "visual_mode": "character",
+    "face_variant": "expressive",
+    "image_sha256": "802c5a41b9d1185df49daaa7e59213d693f6ecaacde629e2f2d1024134930d93",
+    "created_at": "2026-12-07",
+    "review_notes": "Draft. Square RGBA with transparent background verified. One age-adapted character version per scene."
+  },
+  {
+    "id": "0-5-communication-get-help-v1",
+    "title": "Get help — age 5",
+    "age_strand": "0-5",
+    "min_age": 0,
+    "max_age": 5,
+    "category": "communication",
+    "keywords": [
+      "get help",
+      "ask for help",
+      "teacher",
+      "trusted adult"
+    ],
+    "status": "draft",
+    "style": "AAC-style flat cartoon with bold contours",
+    "assets": [
+      "visuals/0-5/communication/get-help-v1.png"
+    ],
+    "alt_text": "The main child approaches a taller trusted adult teacher, looks up and raises a hand to ask for help. Teacher bends slightly to listen with an attentive expression.",
+    "generation_prompt": "Create one square AAC pictogram. The main child approaches a taller trusted adult teacher, looks up and raises a hand to ask for help. Teacher bends slightly to listen with an attentive expression. Main character age 5, large head short limbs. Match supplied reference's bald white character, rounded face, large expressive eyes, bold dark contours, hoodie and backpack design. Adapt to flat solid opaque #1769AA blue clothing and #F28C28 accents, #202020 outlines, opaque white skin and neutral gray secondary clothing. Clearly distinguish main character in blue from secondary person in gray. Entire figures visible with safe margins. Transparent background. No gradients, glow, haze, shadows, textures, lettering or text. Search metadata only: get help.",
+    "source": "Generated with OpenAI ImageGen using the user-linked asking-a-question pictogram at commit c8f2a00416793a8007aa0fcc53a3a3d1da9c633a as the style reference.",
+    "usage_rights": "Visual supports by Ryan Baker-Barrett of Applied Behavioral Health Practice. https://getadhd.care · https://appliedbehavioral.health · https://github.com/appliedbhp/visual-supports. Licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Third-party reference credit retained: Adventurer by Lisa Wischofsky, via DiceBear, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Character proportions, hair, colors and action adapted using AI.",
+    "gender_variant": "neutral",
+    "depicted_age": 5,
+    "visual_mode": "character",
+    "face_variant": "expressive",
+    "image_sha256": "9734a6e609b6c86b642a23f5c3ca888fe92cf6158496271f2c535617fecd83e7",
+    "created_at": "2026-12-07",
+    "review_notes": "Draft. Square RGBA with transparent background verified. One age-adapted character version per scene."
+  },
+  {
+    "id": "0-5-communication-communicate-once-or-twice-v1",
+    "title": "Communicate once or twice — age 5",
+    "age_strand": "0-5",
+    "min_age": 0,
+    "max_age": 5,
+    "category": "communication",
+    "keywords": [
+      "communicate once or twice",
+      "communicate",
+      "say it once",
+      "say it twice",
+      "talk"
+    ],
+    "status": "draft",
+    "style": "AAC-style flat cartoon with bold contours",
+    "assets": [
+      "visuals/0-5/communication/communicate-once-or-twice-v1.png"
+    ],
+    "alt_text": "The main child faces a peer and calmly speaks with one hand open. Above main child show exactly two small empty speech bubbles to symbolize one or two communication attempts. Peer listens.",
+    "generation_prompt": "Create one square AAC pictogram. The main child faces a peer and calmly speaks with one hand open. Above main child show exactly two small empty speech bubbles to symbolize one or two communication attempts. Peer listens. Main character age 5, large head short limbs. Match supplied reference's bald white character, rounded face, large expressive eyes, bold dark contours, hoodie and backpack design. Adapt to flat solid opaque #1769AA blue clothing and #F28C28 accents, #202020 outlines, opaque white skin and neutral gray secondary clothing. Clearly distinguish main character in blue from secondary person in gray. Entire figures visible with safe margins. Transparent background. No gradients, glow, haze, shadows, textures, lettering or text. Search metadata only: communicate once or twice.",
+    "source": "Generated with OpenAI ImageGen using the user-linked asking-a-question pictogram at commit c8f2a00416793a8007aa0fcc53a3a3d1da9c633a as the style reference.",
+    "usage_rights": "Visual supports by Ryan Baker-Barrett of Applied Behavioral Health Practice. https://getadhd.care · https://appliedbehavioral.health · https://github.com/appliedbhp/visual-supports. Licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Third-party reference credit retained: Adventurer by Lisa Wischofsky, via DiceBear, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Character proportions, hair, colors and action adapted using AI.",
+    "gender_variant": "neutral",
+    "depicted_age": 5,
+    "visual_mode": "character",
+    "face_variant": "expressive",
+    "image_sha256": "b0d5a1476a03406f761e8630ab1168127e11272e917189cc25cd31a10fbdc879",
+    "created_at": "2026-12-07",
+    "review_notes": "Draft. Square RGBA with transparent background verified. One age-adapted character version per scene."
+  },
+  {
+    "id": "6-11-communication-ignore-the-other-person-v1",
+    "title": "Ignore the other person — age 10",
+    "age_strand": "6-11",
+    "min_age": 6,
+    "max_age": 11,
+    "category": "communication",
+    "keywords": [
+      "ignore the other person",
+      "ignore",
+      "give space",
+      "focus elsewhere"
+    ],
+    "status": "draft",
+    "style": "AAC-style flat cartoon with bold contours",
+    "assets": [
+      "visuals/6-11/communication/ignore-the-other-person-v1.png"
+    ],
+    "alt_text": "The main child calmly turns their head and shoulders toward a book held in their hands while a peer beside them talks. Main child's eyes clearly look at book, peer has one empty speech bubble.",
+    "generation_prompt": "Create one square AAC pictogram. The main child calmly turns their head and shoulders toward a book held in their hands while a peer beside them talks. Main child's eyes clearly look at book, peer has one empty speech bubble. Main character age 10, school-age proportions. Match supplied reference's bald white character, rounded face, large expressive eyes, bold dark contours, hoodie and backpack design. Adapt to flat solid opaque #1769AA blue clothing and #F28C28 accents, #202020 outlines, opaque white skin and neutral gray secondary clothing. Clearly distinguish main character in blue from secondary person in gray. Entire figures visible with safe margins. Transparent background. No gradients, glow, haze, shadows, textures, lettering or text. Search metadata only: ignore the other person.",
+    "source": "Generated with OpenAI ImageGen using the user-linked asking-a-question pictogram at commit c8f2a00416793a8007aa0fcc53a3a3d1da9c633a as the style reference.",
+    "usage_rights": "Visual supports by Ryan Baker-Barrett of Applied Behavioral Health Practice. https://getadhd.care · https://appliedbehavioral.health · https://github.com/appliedbhp/visual-supports. Licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Third-party reference credit retained: Adventurer by Lisa Wischofsky, via DiceBear, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Character proportions, hair, colors and action adapted using AI.",
+    "gender_variant": "neutral",
+    "depicted_age": 10,
+    "visual_mode": "character",
+    "face_variant": "expressive",
+    "image_sha256": "3fee521b024495048d9625a136111159793c6ebd09e394b7203518de0a114ca7",
+    "created_at": "2026-12-07",
+    "review_notes": "Draft. Square RGBA with transparent background verified. One age-adapted character version per scene."
+  },
+  {
+    "id": "6-11-communication-walk-away-from-the-other-person-v1",
+    "title": "Walk away from the other person — age 10",
+    "age_strand": "6-11",
+    "min_age": 6,
+    "max_age": 11,
+    "category": "communication",
+    "keywords": [
+      "walk away from the other person",
+      "walk away",
+      "leave",
+      "personal space"
+    ],
+    "status": "draft",
+    "style": "AAC-style flat cartoon with bold contours",
+    "assets": [
+      "visuals/6-11/communication/walk-away-from-the-other-person-v1.png"
+    ],
+    "alt_text": "The main child walks away with a clear stepping pose and body facing away from a stationary peer. Leave visible space between them.",
+    "generation_prompt": "Create one square AAC pictogram. The main child walks away with a clear stepping pose and body facing away from a stationary peer. Leave visible space between them. Main character age 10, school-age proportions. Match supplied reference's bald white character, rounded face, large expressive eyes, bold dark contours, hoodie and backpack design. Adapt to flat solid opaque #1769AA blue clothing and #F28C28 accents, #202020 outlines, opaque white skin and neutral gray secondary clothing. Clearly distinguish main character in blue from secondary person in gray. Entire figures visible with safe margins. Transparent background. No gradients, glow, haze, shadows, textures, lettering or text. Search metadata only: walk away from the other person.",
+    "source": "Generated with OpenAI ImageGen using the user-linked asking-a-question pictogram at commit c8f2a00416793a8007aa0fcc53a3a3d1da9c633a as the style reference.",
+    "usage_rights": "Visual supports by Ryan Baker-Barrett of Applied Behavioral Health Practice. https://getadhd.care · https://appliedbehavioral.health · https://github.com/appliedbhp/visual-supports. Licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Third-party reference credit retained: Adventurer by Lisa Wischofsky, via DiceBear, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Character proportions, hair, colors and action adapted using AI.",
+    "gender_variant": "neutral",
+    "depicted_age": 10,
+    "visual_mode": "character",
+    "face_variant": "expressive",
+    "image_sha256": "7041cdbf09786076929966b4b6b3790051263921e444e6d4ed1216dbaeca42ee",
+    "created_at": "2026-12-07",
+    "review_notes": "Draft. Square RGBA with transparent background verified. One age-adapted character version per scene."
+  },
+  {
+    "id": "6-11-communication-get-help-v1",
+    "title": "Get help — age 10",
+    "age_strand": "6-11",
+    "min_age": 6,
+    "max_age": 11,
+    "category": "communication",
+    "keywords": [
+      "get help",
+      "ask for help",
+      "teacher",
+      "trusted adult"
+    ],
+    "status": "draft",
+    "style": "AAC-style flat cartoon with bold contours",
+    "assets": [
+      "visuals/6-11/communication/get-help-v1.png"
+    ],
+    "alt_text": "The main child approaches a taller trusted adult teacher, looks up and raises a hand to ask for help. Teacher bends slightly to listen with an attentive expression.",
+    "generation_prompt": "Create one square AAC pictogram. The main child approaches a taller trusted adult teacher, looks up and raises a hand to ask for help. Teacher bends slightly to listen with an attentive expression. Main character age 10, school-age proportions. Match supplied reference's bald white character, rounded face, large expressive eyes, bold dark contours, hoodie and backpack design. Adapt to flat solid opaque #1769AA blue clothing and #F28C28 accents, #202020 outlines, opaque white skin and neutral gray secondary clothing. Clearly distinguish main character in blue from secondary person in gray. Entire figures visible with safe margins. Transparent background. No gradients, glow, haze, shadows, textures, lettering or text. Search metadata only: get help.",
+    "source": "Generated with OpenAI ImageGen using the user-linked asking-a-question pictogram at commit c8f2a00416793a8007aa0fcc53a3a3d1da9c633a as the style reference.",
+    "usage_rights": "Visual supports by Ryan Baker-Barrett of Applied Behavioral Health Practice. https://getadhd.care · https://appliedbehavioral.health · https://github.com/appliedbhp/visual-supports. Licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Third-party reference credit retained: Adventurer by Lisa Wischofsky, via DiceBear, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Character proportions, hair, colors and action adapted using AI.",
+    "gender_variant": "neutral",
+    "depicted_age": 10,
+    "visual_mode": "character",
+    "face_variant": "expressive",
+    "image_sha256": "6e024ad96474612de46bed2ec32e26f565d4df90dd4f9cfbd2f1e13730a4b77b",
+    "created_at": "2026-12-07",
+    "review_notes": "Draft. Square RGBA with transparent background verified. One age-adapted character version per scene."
+  },
+  {
+    "id": "6-11-communication-communicate-once-or-twice-v1",
+    "title": "Communicate once or twice — age 10",
+    "age_strand": "6-11",
+    "min_age": 6,
+    "max_age": 11,
+    "category": "communication",
+    "keywords": [
+      "communicate once or twice",
+      "communicate",
+      "say it once",
+      "say it twice",
+      "talk"
+    ],
+    "status": "draft",
+    "style": "AAC-style flat cartoon with bold contours",
+    "assets": [
+      "visuals/6-11/communication/communicate-once-or-twice-v1.png"
+    ],
+    "alt_text": "The main child faces a peer and calmly speaks with one hand open. Above main child show exactly two small empty speech bubbles to symbolize one or two communication attempts. Peer listens.",
+    "generation_prompt": "Create one square AAC pictogram. The main child faces a peer and calmly speaks with one hand open. Above main child show exactly two small empty speech bubbles to symbolize one or two communication attempts. Peer listens. Main character age 10, school-age proportions. Match supplied reference's bald white character, rounded face, large expressive eyes, bold dark contours, hoodie and backpack design. Adapt to flat solid opaque #1769AA blue clothing and #F28C28 accents, #202020 outlines, opaque white skin and neutral gray secondary clothing. Clearly distinguish main character in blue from secondary person in gray. Entire figures visible with safe margins. Transparent background. No gradients, glow, haze, shadows, textures, lettering or text. Search metadata only: communicate once or twice.",
+    "source": "Generated with OpenAI ImageGen using the user-linked asking-a-question pictogram at commit c8f2a00416793a8007aa0fcc53a3a3d1da9c633a as the style reference.",
+    "usage_rights": "Visual supports by Ryan Baker-Barrett of Applied Behavioral Health Practice. https://getadhd.care · https://appliedbehavioral.health · https://github.com/appliedbhp/visual-supports. Licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Third-party reference credit retained: Adventurer by Lisa Wischofsky, via DiceBear, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Character proportions, hair, colors and action adapted using AI.",
+    "gender_variant": "neutral",
+    "depicted_age": 10,
+    "visual_mode": "character",
+    "face_variant": "expressive",
+    "image_sha256": "3943c18cbe49c26084ff5601c4ffdab13f732be297f0f20d814320e79989f5fc",
+    "created_at": "2026-12-07",
+    "review_notes": "Draft. Square RGBA with transparent background verified. One age-adapted character version per scene."
+  },
+  {
+    "id": "12-18-communication-ignore-the-other-person-v1",
+    "title": "Ignore the other person — teen",
+    "age_strand": "12-18",
+    "min_age": 12,
+    "max_age": 18,
+    "category": "communication",
+    "keywords": [
+      "ignore the other person",
+      "ignore",
+      "give space",
+      "focus elsewhere"
+    ],
+    "status": "draft",
+    "style": "AAC-style flat cartoon with bold contours",
+    "assets": [
+      "visuals/12-18/communication/ignore-the-other-person-v1.png"
+    ],
+    "alt_text": "The main child calmly turns their head and shoulders toward a book held in their hands while a peer beside them talks. Main child's eyes clearly look at book, peer has one empty speech bubble.",
+    "generation_prompt": "Create one square AAC pictogram. The main child calmly turns their head and shoulders toward a book held in their hands while a peer beside them talks. Main child's eyes clearly look at book, peer has one empty speech bubble. Main character age teen, longer teen limbs. Match supplied reference's bald white character, rounded face, large expressive eyes, bold dark contours, hoodie and backpack design. Adapt to flat solid opaque #1769AA blue clothing and #F28C28 accents, #202020 outlines, opaque white skin and neutral gray secondary clothing. Clearly distinguish main character in blue from secondary person in gray. Entire figures visible with safe margins. Transparent background. No gradients, glow, haze, shadows, textures, lettering or text. Search metadata only: ignore the other person.",
+    "source": "Generated with OpenAI ImageGen using the user-linked asking-a-question pictogram at commit c8f2a00416793a8007aa0fcc53a3a3d1da9c633a as the style reference.",
+    "usage_rights": "Visual supports by Ryan Baker-Barrett of Applied Behavioral Health Practice. https://getadhd.care · https://appliedbehavioral.health · https://github.com/appliedbhp/visual-supports. Licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Third-party reference credit retained: Adventurer by Lisa Wischofsky, via DiceBear, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Character proportions, hair, colors and action adapted using AI.",
+    "gender_variant": "neutral",
+    "depicted_age": 15,
+    "visual_mode": "character",
+    "face_variant": "expressive",
+    "image_sha256": "b4c3e0e3ad6fecf0dc962aa78df6e0cb7a8a0fd86291e9c83b4c922ddaccadb9",
+    "created_at": "2026-12-07",
+    "review_notes": "Draft. Square RGBA with transparent background verified. One age-adapted character version per scene."
+  },
+  {
+    "id": "12-18-communication-walk-away-from-the-other-person-v1",
+    "title": "Walk away from the other person — teen",
+    "age_strand": "12-18",
+    "min_age": 12,
+    "max_age": 18,
+    "category": "communication",
+    "keywords": [
+      "walk away from the other person",
+      "walk away",
+      "leave",
+      "personal space"
+    ],
+    "status": "draft",
+    "style": "AAC-style flat cartoon with bold contours",
+    "assets": [
+      "visuals/12-18/communication/walk-away-from-the-other-person-v1.png"
+    ],
+    "alt_text": "The main child walks away with a clear stepping pose and body facing away from a stationary peer. Leave visible space between them.",
+    "generation_prompt": "Create one square AAC pictogram. The main child walks away with a clear stepping pose and body facing away from a stationary peer. Leave visible space between them. Main character age teen, longer teen limbs. Match supplied reference's bald white character, rounded face, large expressive eyes, bold dark contours, hoodie and backpack design. Adapt to flat solid opaque #1769AA blue clothing and #F28C28 accents, #202020 outlines, opaque white skin and neutral gray secondary clothing. Clearly distinguish main character in blue from secondary person in gray. Entire figures visible with safe margins. Transparent background. No gradients, glow, haze, shadows, textures, lettering or text. Search metadata only: walk away from the other person.",
+    "source": "Generated with OpenAI ImageGen using the user-linked asking-a-question pictogram at commit c8f2a00416793a8007aa0fcc53a3a3d1da9c633a as the style reference.",
+    "usage_rights": "Visual supports by Ryan Baker-Barrett of Applied Behavioral Health Practice. https://getadhd.care · https://appliedbehavioral.health · https://github.com/appliedbhp/visual-supports. Licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Third-party reference credit retained: Adventurer by Lisa Wischofsky, via DiceBear, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Character proportions, hair, colors and action adapted using AI.",
+    "gender_variant": "neutral",
+    "depicted_age": 15,
+    "visual_mode": "character",
+    "face_variant": "expressive",
+    "image_sha256": "563b3fc1c3d79c4d815c2bc1ab795162cce1d8cb290d24869b1269fe48d71593",
+    "created_at": "2026-12-07",
+    "review_notes": "Draft. Square RGBA with transparent background verified. One age-adapted character version per scene."
+  },
+  {
+    "id": "12-18-communication-get-help-v1",
+    "title": "Get help — teen",
+    "age_strand": "12-18",
+    "min_age": 12,
+    "max_age": 18,
+    "category": "communication",
+    "keywords": [
+      "get help",
+      "ask for help",
+      "teacher",
+      "trusted adult"
+    ],
+    "status": "draft",
+    "style": "AAC-style flat cartoon with bold contours",
+    "assets": [
+      "visuals/12-18/communication/get-help-v1.png"
+    ],
+    "alt_text": "The main child approaches a taller trusted adult teacher, looks up and raises a hand to ask for help. Teacher bends slightly to listen with an attentive expression.",
+    "generation_prompt": "Create one square AAC pictogram. The main child approaches a taller trusted adult teacher, looks up and raises a hand to ask for help. Teacher bends slightly to listen with an attentive expression. Main character age teen, longer teen limbs. Match supplied reference's bald white character, rounded face, large expressive eyes, bold dark contours, hoodie and backpack design. Adapt to flat solid opaque #1769AA blue clothing and #F28C28 accents, #202020 outlines, opaque white skin and neutral gray secondary clothing. Clearly distinguish main character in blue from secondary person in gray. Entire figures visible with safe margins. Transparent background. No gradients, glow, haze, shadows, textures, lettering or text. Search metadata only: get help.",
+    "source": "Generated with OpenAI ImageGen using the user-linked asking-a-question pictogram at commit c8f2a00416793a8007aa0fcc53a3a3d1da9c633a as the style reference.",
+    "usage_rights": "Visual supports by Ryan Baker-Barrett of Applied Behavioral Health Practice. https://getadhd.care · https://appliedbehavioral.health · https://github.com/appliedbhp/visual-supports. Licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Third-party reference credit retained: Adventurer by Lisa Wischofsky, via DiceBear, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Character proportions, hair, colors and action adapted using AI.",
+    "gender_variant": "neutral",
+    "depicted_age": 15,
+    "visual_mode": "character",
+    "face_variant": "expressive",
+    "image_sha256": "8fc6458589b31c2acce1519c80518cfb098e95187b067a87ec3b2c96481f3fd6",
+    "created_at": "2026-12-07",
+    "review_notes": "Draft. Square RGBA with transparent background verified. One age-adapted character version per scene."
+  },
+  {
+    "id": "12-18-communication-communicate-once-or-twice-v1",
+    "title": "Communicate once or twice — teen",
+    "age_strand": "12-18",
+    "min_age": 12,
+    "max_age": 18,
+    "category": "communication",
+    "keywords": [
+      "communicate once or twice",
+      "communicate",
+      "say it once",
+      "say it twice",
+      "talk"
+    ],
+    "status": "draft",
+    "style": "AAC-style flat cartoon with bold contours",
+    "assets": [
+      "visuals/12-18/communication/communicate-once-or-twice-v1.png"
+    ],
+    "alt_text": "The main child faces a peer and calmly speaks with one hand open. Above main child show exactly two small empty speech bubbles to symbolize one or two communication attempts. Peer listens.",
+    "generation_prompt": "Create one square AAC pictogram. The main child faces a peer and calmly speaks with one hand open. Above main child show exactly two small empty speech bubbles to symbolize one or two communication attempts. Peer listens. Main character age teen, longer teen limbs. Match supplied reference's bald white character, rounded face, large expressive eyes, bold dark contours, hoodie and backpack design. Adapt to flat solid opaque #1769AA blue clothing and #F28C28 accents, #202020 outlines, opaque white skin and neutral gray secondary clothing. Clearly distinguish main character in blue from secondary person in gray. Entire figures visible with safe margins. Transparent background. No gradients, glow, haze, shadows, textures, lettering or text. Search metadata only: communicate once or twice.",
+    "source": "Generated with OpenAI ImageGen using the user-linked asking-a-question pictogram at commit c8f2a00416793a8007aa0fcc53a3a3d1da9c633a as the style reference.",
+    "usage_rights": "Visual supports by Ryan Baker-Barrett of Applied Behavioral Health Practice. https://getadhd.care · https://appliedbehavioral.health · https://github.com/appliedbhp/visual-supports. Licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Third-party reference credit retained: Adventurer by Lisa Wischofsky, via DiceBear, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Character proportions, hair, colors and action adapted using AI.",
+    "gender_variant": "neutral",
+    "depicted_age": 15,
+    "visual_mode": "character",
+    "face_variant": "expressive",
+    "image_sha256": "d9b96123117d642e2dadef3dc959b100d7170f88a773c8697c2632d2b0960c65",
+    "created_at": "2026-12-07",
+    "review_notes": "Draft. Square RGBA with transparent background verified. One age-adapted character version per scene."
   }
 ]
